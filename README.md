@@ -2,8 +2,6 @@
 
 ## Anfitriões profissionais, avaliações e preço das diárias do Airbnb no Rio de Janeiro (setembro de 2026)
 
-**Autor:** Maria Eduarda Alves Esteves
-
 ## Objetivo
 
 Análise exploratória e pré-processamento dos 48.247 anúncios do Airbnb no Rio de Janeiro, para responder a duas perguntas:
