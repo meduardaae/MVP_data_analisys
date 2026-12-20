@@ -16,7 +16,7 @@ O trabalho é descritivo e termina na preparação dos dados e nenhum modelo é 
 | Arquivo | Descrição |
 |---|---|
 | `preparar_dados.py` | Script que foi utilizado para gerar o arquivo reduzido a partir do original do Inside Airbnb |
-| `data/listings_rio_2026-09-22_reduzido.csv.gz` | Dados usados no notebook: todas as linhas do arquivo original, 23 de 90 colunas, sem dados pessoais |
+| `listings_rio_2026-09-22_reduzido.csv.gz` | Dados usados no notebook: todas as linhas do arquivo original, 23 de 90 colunas, sem dados pessoais |
 | `MVP_Airbnb_Rio.ipynb` | Notebook com código, resultados, decisões e conclusões |
 
 
